@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>ToDo Application</title>
+    <link rel="stylesheet" href="./BOOTSTAP/bootstrap-5.3.3-dist/bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <script src="./BOOTSTAP/bootstrap-5.3.3-dist/bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
+
+        <style>
+            th{
+                text-align: center;
+            }
+        </style>
+</head>
+
+<body>
+    <!-- The navbar section -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">ToDo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Skills
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">HTML</a></li>
+                            <li><a class="dropdown-item" href="#">CSS</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">JS</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Hacking</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-3">
+        <div class="row">
+            <!-- form manipulation -->
+            <!-- left of the Container -->
+            <div class="col-4">
+                <!-- <form> -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- first name -->
+                            <div class="col-6">
+                                <div class="mb-3">
+                                    <label class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="User-f-Name" placeholder="First Name">
+                                </div>
+                            </div>
+                            <!-- last name -->
+                            <div class="col-6">
+                                <div class="mb-3">
+                                    <label class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="User-l-Name" placeholder="Last Name">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <!-- E-mail -->
+                            <div class="col-6">
+                                <div class="mb-4">
+                                    <label class="form-label">E-mail</label>
+                                    <input type="email" class="form-control" id="User-Mail" placeholder="xxx@gmail.com"
+                                        style="width: 19vw;">
+                                </div>
+                            </div>
+                            <!-- Phone number -->
+                            <div class="col-9">
+                                <div class="mb-4">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" id="User-number" placeholder="xxxxx-12345">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- button  -->
+                        <div class="row">
+                            <div class="col-6">
+                                <button type="submit" class="btn btn-primary mt-2"
+                                    style="--bs-btn-padding-y: .2rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .80rem;margin-left: 6vw; width: 12vw;border-radius: 10px;"
+                                    onclick="submit()">
+                                    Submit
+                                </button>
+                                <button type="submit" class="btn btn-danger mt-2"
+                                    style="--bs-btn-padding-y: .2rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .80rem;margin-left: 6vw; width: 12vw;border-radius: 10px;"
+                                    onclick="reset()">
+                                    Reset
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- </form> -->
+            </div>
+
+            <!-- Right of the Container -->
+            <!-- The table posion -->
+            <div class="col-6">
+                <div class="card" style="width: 60vw;">
+                    <div class="card-body">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Name</th>
+                                    <th >Mail</th>
+                                    <th>Phone</th>
+                                </tr>
+                            </thead>
+                            <tbody style="scale:50px;" class="table-group-divider" id="userDetails">
+
+                                <!-- To create the row values in the script file -->
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
